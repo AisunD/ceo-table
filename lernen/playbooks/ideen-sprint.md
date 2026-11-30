@@ -12,7 +12,7 @@ Ohne Bewertung, ohne Kritik, ohne „aber". Ja-und. Menge vor Qualität. Keine P
 Ergebnis: `strategie/traeume/JJJJ-MM-TT-thema.md`.
 
 ## 2. Einordnen (Elli, wertfrei)
-Clustern, Muster benennen, Aisun markiert ihre Herzensideen („Uh-huh").
+Clustern, Muster benennen, Aisun markiert ihre Herzensideen (Ja / Nein / Weiß noch nicht).
 
 ## 3. Realistin (Katharina)
 Wie ginge das konkret? Was braucht es? Kleinster nächster Schritt, 30-Tage-Test. Noch keine Kritik, nur „Wie kann es gehen?".
