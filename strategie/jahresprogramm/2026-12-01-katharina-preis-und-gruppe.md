@@ -43,7 +43,7 @@ Faustregel: 1:1 kostet pro Monat mindestens das Vierfache des Jahresprogramms (B
 
 ## 8. Red Team
 - **Nachfrage ist der Engpass, nicht der Preis.** KiH live brachte 2026 grob 5–7 Plätze (Annahme aus 10.800 €). B braucht 2–3-mal so viele Frauen zum 2,5-fachen Preis. Gegenmittel: Gründungsrunde mit realistisch 8–12, verkauft über Kennenlerngespräche an die warme Liste (Absolventinnen, Heilraum, Extended, Selbststudium, Goldene Dienstage) und eine Warteliste wie bei Olli.
-- **Kalte Neue** springen vom 0€-Workshop jetzt auf 6.000 € statt 2.400 €. Es braucht eine Brücke (KiH-Selbststudium 699 € mit Anrechnung?). Sebastian klärt, ob das Selbststudium bleibt.
+- **Kalte Neue** springen vom 0€-Workshop jetzt auf 6.000 € statt 2.400 €. Aisun 1.12.: KiH gibt es nach dem Start nicht mehr einzeln, nur im Jahresprogramm. Die Brücke müssen also Kennenlerngespräche und Workshops leisten (Vera).
 - **Recht:** Lehrplan, Fragen und Zertifikat machen das FernUSG wahrscheinlich. Bei 6.000 € steht im schlimmsten Fall der ganze Betrag zur Rückzahlung. Die Anwältin prüft den Rahmen vor dem Launch, beim Namen gilt: keine Heilung im Versprechen (HWG).
 
 ## 9. Nächste drei Schritte
