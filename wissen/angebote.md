@@ -47,10 +47,10 @@ Absolventinnen → Heilraum (Übungsraum).
 - Sie wünscht sich: Selbstlernkurs, der ohne sie funktioniert; größere Gruppen; weniger Instagram-Abhängigkeit.
 
 ## Ideen in Planung
-- **Jahresprogramm (Arbeitstitel, Entscheidung 28.11.2026):** Ersetzt künftig Kurs im Heilen live, Heilraum und Heilraum Extended; KiH wird Fundament darin. Eigene Angebote daneben nur noch VIP-Business 1:1 und Seelenklar Journey; sonst kein buchbares 1:1 (Deep Dive nur noch im Jahresprogramm), Entscheidung 30.11. Ausbildung offen. Bis zum Start gilt der heutige Stand. Unterlagen: `strategie/jahresprogramm/`.
+- **Jahresprogramm (Arbeitstitel, Entscheidung 28.11.2026):** Ersetzt künftig Kurs im Heilen live, Heilraum und Heilraum Extended; KiH wird Fundament darin. Eigene Angebote daneben nur noch VIP-Business 1:1 und Seelenklar Journey; sonst kein buchbares 1:1 (Deep Dive nur noch im Jahresprogramm), Entscheidung 30.11. Ausbildung offen. 30.11.: hochpreisig, kleiner Kreis (Aisun kennt jede Frau persönlich), Business-Flügel irgendwann; Name noch offen. Bis zum Start gilt der heutige Stand. Unterlagen: `strategie/jahresprogramm/`.
 - **Hexenkreis (in Entwicklung, Stand 28.11.2026):** Frauen aus der ersten Coach-Ausbildung; eine Gruppe von Frauen schaut gemeinsam auf das Thema einer Frau („irre magisch“, Aisun). Wird ein eigenes Produkt. Ablauf, Dauer, Leitung, Preis noch offen.
 - **Private Begleitung für Frauen (Entwurf, Preis 15.000 € netto, Stand 18.10.2026):** 6 Monate wöchentlich 1:1, Einladung „Ein Raum nur für dich", Versand über Ewald. Noch nicht freigegeben.
-- **Neues VIP-Angebot:** energetische Business-Begleitung für erfolgreiche Unternehmerinnen, drei Räume (Ich, Wir, Es). Name offen.
+- **Neues VIP-Angebot:** energetische Business-Begleitung für erfolgreiche Unternehmerinnen, drei Räume (Ich, Wir, Es). Name offen. Stand 30.11.2026: bleibt erst einmal so stehen, ohne erste Kundin (die angedachte erste Kundin wird es aktuell nicht); evtl. später Business-Flügel im Jahresprogramm.
 - **Community-Bündelung:** alle Produkte in einer Community, zweimal im Jahr Launch, Zugang je ein halbes Jahr.
 - **0€-Workshop-Funnel (Stand Sept. 2026):** Workshop nur noch für Endverbraucherinnen, verkauft ausschließlich KiH, die Ausbildung wird dort nicht mehr erwähnt (Entscheidung Aisun, Juli 2026). Details `wissen/projekte/0euro-workshop/`.
 - **Evergreen-Funnel KiH:** Ads → 35-Min.-On-Demand-Workshop → 7-teilige Mail-Sequenz → ThriveCart (Konzept 2025, siehe `strategie/`).
