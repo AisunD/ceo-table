@@ -52,6 +52,6 @@ Faustregel: 1:1 kostet pro Monat mindestens das Vierfache des Jahresprogramms (B
 3. Anwältin: FernUSG-Rahmen, bevor ein Preis nach außen geht.
 
 **Bauch-Frage an Aisun:** Stell dir vor, eine Frau sagt: „Ich bin dabei. 6.000 € für mein Jahr mit dir.“ Was macht dein Bauch?
-- Uh-huh, das fühlt sich stimmig an.
-- Uh-uh, das ist mir zu viel (dann rechne ich A neu).
+- Ja, das fühlt sich stimmig an.
+- Nein, das ist mir zu viel (dann rechne ich A neu).
 - Weiß noch nicht.
